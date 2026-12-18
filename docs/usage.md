@@ -1,3 +1,14 @@
+<!--
+Copyright (C) 2026 zhenjiangzly
+SPDX-License-Identifier: LPPL-1.3c
+This file may be distributed and/or modified under the conditions
+of the LaTeX Project Public License version 1.3c (see LICENSE).
+LPPL maintenance status: maintained
+Current Maintainer: zhenjiangzly
+This work consists of the files listed in MANIFEST.md.
+Report issues: https://github.com/zhenjiangzly/hbue-beamer/issues
+-->
+
 # HBUE Beamer 使用说明
 
 [返回首页](../README.md) · [完整示例](../HBUE-demo.tex) · [主题源码](../beamerthemeHBUE.sty)
