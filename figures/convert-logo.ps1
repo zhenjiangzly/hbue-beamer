@@ -1,3 +1,12 @@
+# Copyright (C) 2026 zhenjiangzly
+# SPDX-License-Identifier: LPPL-1.3c
+# This file may be distributed and/or modified under the conditions
+# of the LaTeX Project Public License version 1.3c (see LICENSE).
+# LPPL maintenance status: maintained
+# Current Maintainer: zhenjiangzly
+# This work consists of the files listed in MANIFEST.md.
+# Report issues: https://github.com/zhenjiangzly/hbue-beamer/issues
+
 # =============================================================================
 #  SVG → PDF 校徽转换脚本
 #  使用 Inkscape 专业转换, 保持矢量质量
