@@ -1,3 +1,14 @@
+<!--
+Copyright (C) 2026 zhenjiangzly
+SPDX-License-Identifier: LPPL-1.3c
+This file may be distributed and/or modified under the conditions
+of the LaTeX Project Public License version 1.3c (see LICENSE).
+LPPL maintenance status: maintained
+Current Maintainer: zhenjiangzly
+This work consists of the files listed in MANIFEST.md.
+Report issues: https://github.com/zhenjiangzly/hbue-beamer/issues
+-->
+
 # HBUE Beamer
 
 给湖北经济学院做的中文 LaTeX 幻灯片模板。最初做课程汇报时，我没找到合适的湖经模板，就自己写了一份。
