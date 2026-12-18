@@ -45,4 +45,6 @@ xelatex HBUE-demo.tex
 
 设计和实现参考了 [SJTUBeamer](https://github.com/sjtug/SJTUBeamer)、[USTCBeamer](https://github.com/ustctug/ustcbeamer)、[University-Presentation-Beamer](https://github.com/WQT1123/University-Presentation-Beamer) 和 [Metropolis](https://github.com/matze/mtheme)。
 
-模板采用 [LPPL 1.3c](./LICENSE)。如有编译或排版问题，欢迎[提交 Issue](https://github.com/zhenjiangzly/hbue-beamer/issues/new)，附上报错信息或截图。
+模板源码、示例源码、转换脚本和使用说明采用 [LPPL 1.3c](./LICENSE)。校徽和校名图形素材不在授权范围内，详见[文件清单与许可范围](./MANIFEST.md)。
+
+如有编译或排版问题，欢迎[提交 Issue](https://github.com/zhenjiangzly/hbue-beamer/issues/new)，附上报错信息或截图。
